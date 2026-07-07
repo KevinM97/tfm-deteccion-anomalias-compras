@@ -1,0 +1,9 @@
+indicador,valor
+archivo_dataset,Procurement KPI Analysis Dataset.csv
+registros_originales,777
+variables_originales,11
+registros_entrenamiento_normales,543
+registros_prueba_total,350
+anomalias_controladas_prueba,116
+dimension_matriz_modelado,32
+columnas_identificador_excluidas,po_id

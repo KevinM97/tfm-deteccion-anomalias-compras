@@ -1,0 +1,21 @@
+
+Resumen automático de resultados para el capítulo 5
+--------------------------------------------------
+
+Dataset utilizado: Procurement KPI Analysis Dataset.csv
+
+Registros originales: 777
+Registros de entrenamiento normales: 543
+Registros de prueba: 350
+Anomalías controladas en prueba: 116
+Dimensión final de modelado: 32 variables transformadas
+
+Mejor modelo según PR-AUC: LOF
+
+PR-AUC: 0.9335
+ROC-AUC: 0.9309
+Precision: 0.8707
+Recall: 0.8707
+F1-score: 0.8707
+
+Los modelos fueron entrenados sin utilizar la etiqueta de anomalía. La etiqueta se empleó únicamente en la fase de evaluación para comparar la capacidad de priorización de casos sospechosos.
